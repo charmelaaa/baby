@@ -95,3 +95,6 @@ footer { padding: 18px 12px 25px; text-align: center; color: #5d8db2; font-size:
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+.music-toggle {
+    display: none;
+}

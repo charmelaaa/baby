@@ -8,19 +8,25 @@ function setMusicLabel(isPlaying) {
   musicIcon.textContent = isPlaying ? "♫" : "♪";
 }
 
-musicToggle.addEventListener("click", async () => {
-  if (music.paused) {
-    try {
-      await music.play();
-      setMusicLabel(true);
-    } catch {
-      musicLabel.textContent = "Add your song MP3";
-    }
-  } else {
-    music.pause();
-    setMusicLabel(false);
+// Automatically play music when website opens
+async function startMusic() {
+  try {
+    await music.play();
+    setMusicLabel(true);
+  } catch (error) {
+    console.log("Autoplay blocked. Waiting for first interaction.");
   }
-});
+}
+
+// Try autoplay when page loads
+window.addEventListener("load", startMusic);
+
+// Start music on the first click anywhere
+document.addEventListener("click", function playOnFirstClick() {
+  if (music.paused) {
+    startMusic();
+  }
+}, { once: true });
 
 document.getElementById("beginButton").addEventListener("click", () => {
   showScreen("envelopeScreen");
