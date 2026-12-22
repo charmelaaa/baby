@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#c8e8ff">
+  <title>Our Little Universe — Charmela & Joy 💙</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky-glow"></div>
+  <div class="sparkles" aria-hidden="true"></div>
+  <div id="floating-layer" aria-hidden="true"></div>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Play or pause our song">
+    <span id="musicIcon">♫</span><span id="musicLabel">Play our song</span>
+  </button>
+  <audio id="ourSong" loop preload="none">
+    <source src="music/our-song.mp3" type="audio/mpeg">
+  </audio>
+
+  <main>
+    <section class="screen welcome-screen" id="welcome">
+      <div class="glass-card welcome-card">
+        <div class="tiny-stars">✦　⋆　✧　⋆　✦</div>
+        <div class="hero-heart">💙</div>
+        <p class="eyebrow">A LITTLE WORLD MADE JUST FOR YOU</p>
+        <h1>Our Little<br><span>Universe</span></h1>
+        <p class="names">Charmela <span>♡</span> Joy</p>
+        <p class="intro">A small surprise for my favorite person.<br>Every little detail is here with love.</p>
+        <button class="primary-button" id="beginButton" type="button">Open your surprise <span>💌</span></button>
+        <p class="date-note">A little more love, every 27th ✨</p>
+      </div>
+    </section>
+
+    <section class="screen envelope-screen hidden" id="envelopeScreen">
+      <p class="eyebrow">JUST FOR YOU, MY BABY</p>
+      <h2>A letter from my heart</h2>
+      <p class="soft-copy">Tap the envelope to open it, love.</p>
+      <button class="envelope-button" id="envelopeButton" type="button" aria-label="Open the love letter">
+        <span class="envelope-back"></span>
+        <span class="letter-peek"><span>To my baby Joy</span><b>With all my love,</b><i>Charmela ♡</i></span>
+        <span class="envelope-pocket"></span>
+        <span class="envelope-flap"></span>
+        <span class="wax-seal">💙</span>
+      </button>
+      <p class="hint">Psst... there's something waiting inside.</p>
+    </section>
+
+    <section class="screen letter-screen hidden" id="letterScreen">
+      <article class="letter-paper">
+        <div class="paper-sparkle">✧ 💙 ✧</div>
+        <p class="letter-date">THE 27TH — OUR LITTLE CELEBRATION</p>
+        <h2>Happy Monthsary,<br>my baby!</h2>
+        <p>My dearest Joy,</p>
+        <p>Another month with you, and I'm still thankful that I have you in my life. I know we're not perfect, and there are times when we misunderstand each other or have disagreements, but I hope you know that I never want those little things to make us give up on each other.</p>
+        <p>Thank you for staying, for understanding me, for making me happy, and for loving me even on days when I'm not easy to understand. I appreciate all the little things you do, even those things you probably don't realize mean so much to me.</p>
+        <p>I may not always know the right words to express how much you mean to me, but I hope my actions show you how much I love and value you. I want us to keep growing together, learning from our mistakes, supporting each other, and making more beautiful memories.</p>
+        <p>I don't know what the future holds, but I hope we continue choosing each other through the good days and the difficult ones. I want more monthsaries, more laughter, more adventures, and more moments with you.</p>
+        <p>Happy Monthsary again, my baby! I love you so much. Here's to more months and memories together. Always remember that you are appreciated, valued, and loved. ❤️</p>
+        <p class="signoff">Forever yours,<br><strong>Your Baby, Charmela</strong> 💙</p>
+        <button class="primary-button" id="memoriesButton" type="button">Our memories together 📸</button>
+      </article>
+    </section>
+
+    <section class="screen memories-screen hidden" id="memoriesScreen">
+      <p class="eyebrow">LITTLE MOMENTS, BIG LOVE</p>
+      <h2>Our memories together</h2>
+      <p class="soft-copy">Some of my favorite moments are the ones with you. 💙</p>
+      <div class="memory-grid">
+        <figure class="memory-card tilt-left">
+          <img src="photos/us1.jpg" alt="A sweet memory of us together">
+          <figcaption>My favorite people: us. ♡</figcaption>
+        </figure>
+        <figure class="memory-card tilt-right">
+          <img src="photos/us2.jpg" alt="A happy picture of us together">
+          <figcaption>Every moment with you.</figcaption>
+        </figure>
+        <figure class="memory-card tilt-right">
+          <img src="photos/us3.jpg" alt="A lovely memory of us together">
+          <figcaption>Our little happiness. 🥹</figcaption>
+        </figure>
+        <figure class="memory-card tilt-left">
+          <img src="photos/us4.jpg" alt="Another special memory of us together">
+          <figcaption>More memories to come. ✨</figcaption>
+        </figure>
+      </div>
+      <button class="primary-button" id="secretButton" type="button">One last surprise... 💌</button>
+    </section>
+
+    <section class="screen secret-screen hidden" id="secretScreen">
+      <div class="glass-card secret-card">
+        <div class="hero-heart">💙</div>
+        <p class="eyebrow">A LITTLE PROMISE</p>
+        <h2>To my Joy,<br>my favorite hello.</h2>
+        <p>I don't need us to be perfect. I just hope we keep choosing each other, keep learning, and keep making room for more laughter and memories.</p>
+        <p>Thank you for being part of my world. If I get to make one wish, it's for many more 27ths with you.</p>
+        <div class="forever">I LOVE YOU, JOY! 💙</div>
+        <p class="signature">Always your baby,<br>Charmela ♡</p>
+        <button class="text-button" id="restartButton" type="button">Read my letter again ↺</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>made with love, just for Joy · Charmela ♡</footer>
+  <script src="script.js"></script>
+</body>
+</html>
